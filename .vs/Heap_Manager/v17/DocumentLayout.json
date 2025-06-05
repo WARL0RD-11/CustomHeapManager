@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GIT\\CustomHeapManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DD4F38-5988-46C8-91D2-166A59708EF4}|Heap_Manager\\Heap_Manager.vcxproj|D:\\GIT\\CustomHeapManager\\Heap_Manager\\Allocators.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C3DD4F38-5988-46C8-91D2-166A59708EF4}|Heap_Manager\\Heap_Manager.vcxproj|solutionrelative:Heap_Manager\\Allocators.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DD4F38-5988-46C8-91D2-166A59708EF4}|Heap_Manager\\Heap_Manager.vcxproj|D:\\GIT\\CustomHeapManager\\Heap_Manager\\BitArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C3DD4F38-5988-46C8-91D2-166A59708EF4}|Heap_Manager\\Heap_Manager.vcxproj|solutionrelative:Heap_Manager\\BitArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DD4F38-5988-46C8-91D2-166A59708EF4}|Heap_Manager\\Heap_Manager.vcxproj|D:\\GIT\\CustomHeapManager\\Heap_Manager\\MemorySystem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C3DD4F38-5988-46C8-91D2-166A59708EF4}|Heap_Manager\\Heap_Manager.vcxproj|solutionrelative:Heap_Manager\\MemorySystem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3DD4F38-5988-46C8-91D2-166A59708EF4}|Heap_Manager\\Heap_Manager.vcxproj|D:\\GIT\\CustomHeapManager\\Heap_Manager\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C3DD4F38-5988-46C8-91D2-166A59708EF4}|Heap_Manager\\Heap_Manager.vcxproj|solutionrelative:Heap_Manager\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Allocators.cpp",
+              "DocumentMoniker": "D:\\GIT\\CustomHeapManager\\Heap_Manager\\Allocators.cpp",
+              "RelativeDocumentMoniker": "Heap_Manager\\Allocators.cpp",
+              "ToolTip": "D:\\GIT\\CustomHeapManager\\Heap_Manager\\Allocators.cpp",
+              "RelativeToolTip": "Heap_Manager\\Allocators.cpp",
+              "ViewState": "AgIAACcAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-05T15:06:03.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BitArray.cpp",
+              "DocumentMoniker": "D:\\GIT\\CustomHeapManager\\Heap_Manager\\BitArray.cpp",
+              "RelativeDocumentMoniker": "Heap_Manager\\BitArray.cpp",
+              "ToolTip": "D:\\GIT\\CustomHeapManager\\Heap_Manager\\BitArray.cpp",
+              "RelativeToolTip": "Heap_Manager\\BitArray.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-05T15:06:01.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MemorySystem.cpp",
+              "DocumentMoniker": "D:\\GIT\\CustomHeapManager\\Heap_Manager\\MemorySystem.cpp",
+              "RelativeDocumentMoniker": "Heap_Manager\\MemorySystem.cpp",
+              "ToolTip": "D:\\GIT\\CustomHeapManager\\Heap_Manager\\MemorySystem.cpp",
+              "RelativeToolTip": "Heap_Manager\\MemorySystem.cpp",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-05T15:05:54.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\GIT\\CustomHeapManager\\Heap_Manager\\main.cpp",
+              "RelativeDocumentMoniker": "Heap_Manager\\main.cpp",
+              "ToolTip": "D:\\GIT\\CustomHeapManager\\Heap_Manager\\main.cpp",
+              "RelativeToolTip": "Heap_Manager\\main.cpp",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-05T15:03:06.502Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
